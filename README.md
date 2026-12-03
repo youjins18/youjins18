@@ -36,7 +36,7 @@
 ## Projects
 
 ### 🙏🏻 HiH
-***2026.08 ~ Present***
+***2026.08 ~ 2026.11***
 
 - **Description:** Leader–Payload–Follower cooperative aerial transport for nonprehensile payload manipulation.
 - **Keywords:** Cooperative Aerial Transport · Nonprehensile Manipulation · Payload Transportation
