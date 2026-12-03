@@ -34,15 +34,6 @@
 <br>
 
 ## Projects
-
-### 🙏🏻 HiH
-***2026.08 ~ 2026.11***
-
-- **Description:** Leader–Payload–Follower cooperative aerial transport for nonprehensile payload manipulation.
-- **Keywords:** Cooperative Aerial Transport · Nonprehensile Manipulation · Payload Transportation
-
----
-
 ### 🐉 T-PAM
 ***2025.10 ~ Present***
 
@@ -56,6 +47,14 @@
 
 - **Description:** Aerial manipulator for autonomous cone harvesting in forest environments.
 - **Keywords:** Aerial Manipulation · Robotic Harvesting · Task-Space Control · Autonomous Manipulation
+
+---
+
+### 🙏🏻 HiH
+***2026.08 ~ 2026.11***
+
+- **Description:** Leader–Payload–Follower cooperative aerial transport for nonprehensile payload manipulation.
+- **Keywords:** Cooperative Aerial Transport · Nonprehensile Manipulation · Payload Transportation
 
 ---
 
